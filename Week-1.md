@@ -15,7 +15,10 @@ Deze dag hebben we een update/nieuwe date gekregen voor onze database zodat we d
 
 Hierbij hebben we voor de ratings in de database getallen gekregen van 1-5 om een rating te maken. De waarde hiervan kunnen we dan gebruiken in om in JavaScript de sterretjes een value te geven en werkend te maken. Ik had toevallig met een ander project ongeveer hetzelfde gemaakt maar dan voor een slider. 
 
-https://lemuelmgsn.github.io/look-and-feel-corporate-identity/
+[Link naar de website](https://lemuelmgsn.github.io/look-and-feel-corporate-identity/)
+
+[Link naar de repo](https://github.com/lemuelmgsn/look-and-feel-corporate-identity/blob/main/scripts/script.js)
+
 
 
 ```
