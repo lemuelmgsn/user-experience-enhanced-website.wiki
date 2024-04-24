@@ -53,6 +53,19 @@ let rangevalue = document.getElementById("myRange");
             });
 ```
 
+## Testen - Performance Audit
+
+We hebben de opdracht gekregen om een performance audit te doen op je eigen project waar je images hebt staan. Dit doen we om de user experience te verbeteren. 
+
+Dit zijn me resultaten vóór de verbetering:
+
+<img src="https://github.com/lemuelmgsn/user-experience-enhanced-website/assets/144004180/afffaf81-9544-4ed5-bb3b-8f54fdd9c8d1" width="700" height="600">
+
+<img src="https://github.com/lemuelmgsn/user-experience-enhanced-website/assets/144004180/8a0b8e5c-9d7f-4f24-90da-f20ccb38e3f2" width="700" height="600">
+
+
+
+
 
 
 
