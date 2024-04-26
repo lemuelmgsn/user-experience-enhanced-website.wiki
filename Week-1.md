@@ -88,7 +88,7 @@ Hiervoor heb ik de ondestaande code toegepast:
 ***
 
 
-## Bouwen
+## Bouwen - profielen met avatars
 
 Ik heb met de nieuwe data in de database profielen gemaakt voor verschillende accounts. Hierbij heb ik de naam en avatar opgehaald uit de database zoals je hieronder kunt zien.
 
