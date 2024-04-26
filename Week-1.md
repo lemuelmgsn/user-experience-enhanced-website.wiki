@@ -90,6 +90,26 @@ Hiervoor heb ik de ondestaande code toegepast:
 
 ## Bouwen
 
+Ik heb met de nieuwe data in de database profielen gemaakt voor verschillende accounts. Hierbij heb ik de naam en avatar opgehaald uit de database zoals je hieronder kunt zien.
+
+
+```
+            <div class="beoordelingen">
+                <p>Beoordelingen van: </p>
+                <br>
+                <ul>
+                    <% users.forEach(user => { %>
+                        <div class="user-list">
+                            <img class="avatar-image" src="https://fdnd-agency.directus.app/assets/<%=user.avatar%>"> 
+                        <li class="user-li"><%= user.name %></li>
+                        </div>
+                    <% }); %>
+                </ul>
+            </div>
+```
+![image](https://github.com/lemuelmgsn/user-experience-enhanced-website/assets/144004180/1c5e3f10-a676-4d39-9db4-db28229280d7)
+
+
 
 
 
