@@ -1,4 +1,4 @@
-.
+Algemene feedback (in het hele groepje)
 
 Forms bij buttons zodat je kan posten naar de server. met action
 
@@ -8,11 +8,11 @@ post route maken - en dan code proberen zodat t werkt
 
 uitleg bij server side code met comments zodat je zelf begrijpt wat je doet
 
-eigen feedback:
+Eigen feedback:
 
-server side goed inspringen
+server side beter inspringen
 
-in je url geen werkwoord zetten, want post get> 
+in je url geen werkwoord zetten, want in de app.post/get/fetch" zegt het al wat het doet.
 
 velden in de formulier laten staan zodat alles gelijk werkt 
 
