@@ -9,6 +9,9 @@ Daarnaast hebben we met het groepje van Funda een soort analyse/ontwerp gemaakt 
 <img src="https://github.com/lemuelmgsn/user-experience-enhanced-website/assets/144004180/3002d4ce-3a90-47ef-b983-4bbd55d78cc5" width="500" height="600">
 
 
+***
+
+
 ## Analyseren 22-2-2024
 
 Deze dag hebben we een update/nieuwe date gekregen voor onze database zodat we data kunnen ophalen voor de komende componenten zoals: gebruikers, notities, en ratings.
@@ -53,6 +56,9 @@ let rangevalue = document.getElementById("myRange");
             });
 ```
 
+***
+
+
 ## Testen - Performance Audit
 
 We hebben de opdracht gekregen om een performance audit te doen op je eigen project waar je images hebt staan. Dit doen we om de user experience te verbeteren. 
@@ -78,6 +84,11 @@ Hiervoor heb ik de ondestaande code toegepast:
                     <img class="house-image" src="https://fdnd-agency.directus.app/assets/<%= house.poster_image %>" alt="image house"> 
                 </picture>
 ```
+
+***
+
+
+## Bouwen
 
 
 
