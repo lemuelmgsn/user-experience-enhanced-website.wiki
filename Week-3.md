@@ -7,4 +7,14 @@ Als oplossing hebben we bedacht dat als de browser/device geen JavaScript onders
 Dit zorgt ervoor dat het maken van notities voor de website nogsteeds mogelijk is voor gebruikers die geen JS ondersteunen/toelaten.
 
 
+# Sprintreview 7-5-24
 
+Feedback voor ons allemaal:
+
+Zorg dat alle posts werken, dat is nu prioriteit.
+
+Eigen feedback:
+
+Geen scroll voor de profielen want het is minder goed voor User Experience.
+
+een oplossing daarvoor is om de ruimte tussen profielen misschien kleiner te maken. Of dat je alleen het icoontje ziet en dan erover kan hoveren en je de naam kan zien. 
