@@ -18,3 +18,7 @@ Eigen feedback:
 Geen scroll voor de profielen want het is minder goed voor User Experience.
 
 een oplossing daarvoor is om de ruimte tussen profielen misschien kleiner te maken. Of dat je alleen het icoontje ziet en dan erover kan hoveren en je de naam kan zien. 
+
+## Integreren
+
+De website staat live op: https://user-experience-enhanced-website-xcbz.onrender.com
